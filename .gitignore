@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables (NEVER push API keys or secrets)
+.env
+client/.env
+server/.env
+
+# Production builds & logs
+client/dist/
+.DS_Store
+*.log
